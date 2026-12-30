@@ -4,7 +4,7 @@
 
 ## Result
 
-[gray_continua.png]
+![gray_continua.png]
 
 ## What Adora Does
 
