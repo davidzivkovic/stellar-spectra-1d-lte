@@ -4,7 +4,7 @@
 
 ## Result
 
-![gray_continua.png]
+<img src="./gray_continua.png" alt="MARCS model continua" width="750">
 
 ## What Adora Does
 
