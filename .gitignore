@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.DS_Store
+continua.npz
+marcs_grid_spectra.npz
+eos_check.txt
+*.mod.gz.tmp
