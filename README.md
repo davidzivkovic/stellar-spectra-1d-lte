@@ -6,6 +6,9 @@
 
 <img src="./gray_continua.png" alt="MARCS model continua" width="750">
 
+*Figure 1: Model stellar continua computed with Adora from different MARCS atmospheres. Solid lines correspond to log g = 4.5, dashed lines to log g = 2.5, and dotted lines show the Planck blackbody flux (π Bν(Teff)) for comparison.*
+
+
 ## What Adora Does
 
 **Adora** ([Adora repository](<link-to-adora-repo>)) is an external 1D LTE radiative transfer and spectral synthesis code (not included in this repo) built on JAX and Lightweaver. Given a model atmosphere cube (`T`, `Pg`, `ne`, `nH`, `vturb`, etc.) and layer thicknesses `dz` in SI units, it computes emergent Stokes intensity spectra across a requested wavelength grid.
