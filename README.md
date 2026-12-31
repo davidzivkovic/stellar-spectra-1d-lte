@@ -109,8 +109,6 @@ s+0.00  s-process element ratio [s/Fe]
   to Adora.
 - Viewing-angle integration uses `dz / mu` scaling (exact for plane-parallel
   geometry only).
-- Only two Fe I lines are in the line list, so the output is effectively pure
-  continuum (no line blanketing).
 - The MARCS grid ends at `8000 K`; hotter stars require another grid such as
   ATLAS9.
 
