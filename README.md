@@ -3,7 +3,7 @@
 1D LTE stellar continua computed with **Adora** using **MARCS** model
 atmospheres. The goal is to replicate the model continuum plot (`log F_nu` vs. wavelength) from David F.
 Gray's *The Observation and Analysis of Stellar Photospheres* and check it against Planck blackbody curves.
-
+ 
 ## What it does
 
 An atmosphere model gives temperature, pressure, electron density, and mass
