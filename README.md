@@ -1,19 +1,17 @@
 # stellar-spectra-1d-lte
 
 1D LTE stellar continua computed with **Adora** using **MARCS** model
-atmospheres (one atmosphere = one "pixel", looped model by model). The goal is
-to replicate the model continuum plot (`log F_nu` vs. wavelength) from David F.
-Gray's *The Observation and Analysis of Stellar Photospheres* and check it
-against Planck blackbody curves.
+atmospheres. The goal is to replicate the model continuum plot (`log F_nu` vs. wavelength) from David F.
+Gray's *The Observation and Analysis of Stellar Photospheres* and check it against Planck blackbody curves.
 
-## What it's doing
+## What it does
 
 An atmosphere model gives temperature, pressure, electron density, and mass
 density as a function of depth. `marcs_loader.py` reads a 1D MARCS model file,
 converts it from CGS to SI, flips the depth order so the deep boundary is at
 index `0`, and packs it into the `(1, 1, Nz)` cube that Adora expects.
 
-**Adora** ([Adora repository](<link-to-adora-repo>)) is a separate 1D LTE
+**Adora** ([Adora repository](<https://github.com/ivanzmilic/Adora_exp>)) is a separate 1D LTE
 radiative transfer and spectral synthesis code built on JAX and Lightweaver
 (not included here). Given an atmosphere cube and layer thicknesses `dz`, it
 computes the emergent Stokes intensity across a wavelength grid. It doesn't
@@ -42,7 +40,6 @@ and dotted lines show the Planck blackbody flux (π Bν(Teff)) for comparison.*
 marcs_loader.py    parses MARCS .mod / .mod.gz files into Adora SI cubes
 continua_plot.py   loops over models, integrates F_nu, caches and plots
 models_grid/       selected MARCS atmosphere models
-results/           output folder for figures
 gray_continua.png  current continuum plot
 requirements.txt   numpy, matplotlib, jax, lightweaver
 ```
